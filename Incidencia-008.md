@@ -1,4 +1,4 @@
-## Incidencia 008 - No hay límite de tamaño en la carga de imágenes para el perfil de usuario
+## IN008 - No hay límite de tamaño en la carga de imágenes para el perfil de usuario
 
 ### Comportamiento esperado
 
