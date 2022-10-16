@@ -1,4 +1,4 @@
-## Incidencia 009 - No se puede revocar la invitación de un usuario
+## IN009 - No se puede revocar la invitación de un usuario
 
 ### Comportamiento esperado
 
