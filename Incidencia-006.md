@@ -1,4 +1,4 @@
-## Incidencia 006 - Error en la creación de etiqueta con nombres de longitud mayor a 191 caracteres
+## IN006 - Error en la creación de etiqueta con nombres de longitud mayor a 191 caracteres
 
 ### Comportamiento esperado
 
