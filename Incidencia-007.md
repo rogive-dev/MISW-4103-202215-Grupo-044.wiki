@@ -1,4 +1,4 @@
-## Incidencia 007 - Error al enviar correo en la recuperación de contraseña
+## IN007 - Error al enviar correo en la recuperación de contraseña
 
 ### Comportamiento esperado
 
