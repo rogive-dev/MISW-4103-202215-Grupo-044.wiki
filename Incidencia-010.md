@@ -1,4 +1,4 @@
-## Incidencia 010 - No se pueden seleccionar fechas futuras en la fecha de publicación de una página
+## IN010 - No se pueden seleccionar fechas futuras en la fecha de publicación de una página
 
 ### Comportamiento esperado
 
