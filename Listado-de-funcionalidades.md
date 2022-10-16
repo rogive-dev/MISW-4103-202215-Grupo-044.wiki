@@ -2,7 +2,7 @@
 
 | Nombre                      | Descripción                                                                                                       |
 | --------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Ver sitio                   | El sistema permite visualizar el sitio que se ha configurado                                                      |
+| Ver sitio                   | El sistema permite visualizar el sitio que se ha configurado desde el admin                                       |
 | Crear post                  | El sistema permite crear un post                                                                                  |
 | Actualizar post             | El sistema permite actualizar un post en donde se puede gestionar su url                                          |
 | Crear usuario               | El sistema permite crear un usuario                                                                               |
