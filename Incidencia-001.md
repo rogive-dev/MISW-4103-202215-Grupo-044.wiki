@@ -12,8 +12,7 @@ Cuando se ingresa a la opción de ver sitio, se muestra el home del sitio. Luego
 
 1. Ingresar a la URL http://localhost:2368/ghost para acceder a la interfaz de administración de Ghost
 2. En el menú principal de la interfaz hacer click en el item "View site" para acceder al sitio
-3. En la barra de navegación hacer click en el recurso "help" para ser redirigido a la documentacion de Ghost
-4. Se observa el siguiente mensaje de error '_La página ghost.org ha rechazado la conexión_'.
+3. En la barra de navegación hacer click en el recurso "help" para ser redirigido a la documentacion de Ghost pero muestra el mensaje de error '_La página ghost.org ha rechazado la conexión_'.
 
 ### Evidencias
 
