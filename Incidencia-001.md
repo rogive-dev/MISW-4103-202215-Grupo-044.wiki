@@ -1,4 +1,4 @@
-## IN001 - Error al acceder al recurso 'help' al visualizar el sitio desde el admin
+## IN001 - Error al acceder al recurso 'help' de la barra de navegación del sitio desde el admin
 
 ### Comportamiento esperado
 
