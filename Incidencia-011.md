@@ -1,4 +1,4 @@
-## IN011 - No permite invitar a un usuario colaborador
+## IN011 - No permite reenviar una invitacion a un usuario colaborador
 
 ### Comportamiento esperado
 
