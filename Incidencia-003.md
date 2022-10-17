@@ -19,7 +19,7 @@ Cuando se ingresa al panel de configuración en una actualizacion de un post, se
 
 ### Evidencias
 
-[Video de la prueba](https://uniandes-my.sharepoint.com/:v:/g/personal/ie_rodriguez_uniandes_edu_co/EQ-Q38cd-KdGjoj1Xg620PcBNZKJceGet2lQTZ7d5PP_XA?e=TMgx1l)
+[Video de la prueba](https://uniandes-my.sharepoint.com/:v:/g/personal/ie_rodriguez_uniandes_edu_co/EXjpZigeyZ9ClhM1tins1w4BgfpDpNjygwOMLVzSVSHIOg?e=HlDoUu)
 
 ### Contexto
 
