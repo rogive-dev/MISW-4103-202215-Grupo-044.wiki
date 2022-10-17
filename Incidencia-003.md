@@ -1,4 +1,4 @@
-## IN002 - No se valida la url del post
+## IN003 - No se valida la url del post
 
 ### Comportamiento esperado
 
