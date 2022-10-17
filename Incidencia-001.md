@@ -1,8 +1,8 @@
-## IN006 - Error en la creación de etiqueta con nombres de longitud mayor a 191 caracteres
+## IN001 - Error al acceder al recurso 'help' al visualizar el sitio desde el admin
 
 ### Comportamiento esperado
 
-Al tratar de crear una etiqueta con un nombre cuya longitud sea mayor a 191 caracteres, el sistema debe mostrar un mensaje de error indicando que la longitud debe ser menor a los 191 caracteres. Una vez que se haya corregido la longitud, el sistema debe permitir guardar la etiqueta sin necesidad de recargar la página o volver a ingresar al formulario de creación de etiqueta.
+Al acceder en la opción de visualizar sitio, se mostrara el home del sitio. Luego al acceder al recurso 'help' en la barra de navegación se espera que se redirija a la pagina de documentacion de Ghost.
 
 ### Comportamiento actual
 
