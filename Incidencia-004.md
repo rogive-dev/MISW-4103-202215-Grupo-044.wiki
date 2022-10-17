@@ -13,7 +13,7 @@ Cuando se ingresa al formulario de creación de usuario y se ingresa un formato 
 1. Ingresar a la URL http://localhost:2368/ghost/#/setup/one para acceder al proceso de creación de usuario
 2. Hacer click en '_Create your account_' para avanzar al paso 2
 3. Rellenar los datos en el formulario y agregar una imagen invalida (dimensiones no cuadradas o formato svg)
-4. Hacer click en '_Last step: Invite staff users_' y se muestra el siguiente mensaje de error '_Validation error. cannot upload image. Please select a valid image file with square dimensions._'
+4. Hacer click en '_Last step: Invite staff users_' y se mostrara el siguiente mensaje de error '_Validation error. cannot upload image. Please select a valid image file with square dimensions._'
 5. Regargar la pagina
 
 ### Evidencias
