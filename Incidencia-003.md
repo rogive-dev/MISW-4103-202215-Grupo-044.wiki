@@ -1,4 +1,4 @@
-## IN003 - No se valida la url del post
+## IN003 - No se valida la url al actualizar un post
 
 ### Comportamiento esperado
 
