@@ -1,19 +1,21 @@
-## IN002 - No se contabiliza los caracteres especiales cuando se crea un nuevo post
+## IN002 - No se valida la url del post
 
 ### Comportamiento esperado
 
-Al crear un post e ingresar contenido con caracteres especiales, debería contabilizar las palabras.
+Al actualizar un post e ingresar al panel de configuración y ingresar espacios en blanco como una url, deberia validar el url.
 
 ### Comportamiento actual
 
-Cuando se ingresa contenido con caracteres especiales, el contador de palabras no funciona.
+Cuando se ingresa al panel de configuración en una actualizacion de un post, se admite espacios en blanco como una url y permite actualizar.
 
 ### Pasos a reproducir
 
 1. Ingresar a la URL http://localhost:2368/ghost para acceder a la interfaz de administración de Ghost
 2. En el menú principal de la interfaz hacer click en el item "Posts" para acceder a la lista de posts
-3. Hacer click en el boton "New post"
-4. Ingresar un titulo para el post y luego ingresar contenido con caracteres especiales, en este caso ingresar cualquiera de estos caracteres (μ#$"$%/&), no se contabilizan las palabras en el contador de la esquina inferior derecha.
+3. Seleccionar un post para editarlo
+3. Hacer click en el panel de configuración (icono del engrane)
+4. Ingresar espacios en blanco en el campo de url
+5. Hacer click en publish
 
 ### Evidencias
 
