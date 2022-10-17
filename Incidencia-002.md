@@ -17,7 +17,7 @@ Cuando se ingresa contenido con caracteres especiales, el contador de palabras n
 
 ### Evidencias
 
-[Video de la prueba](https://uniandes-my.sharepoint.com/:v:/g/personal/ie_rodriguez_uniandes_edu_co/EdWoq_4vZMtGqDrWeyHYrV0B5KPZNavK-YaNAbkLHP8heg?e=uw4j5b)
+[Video de la prueba](https://uniandes-my.sharepoint.com/:v:/g/personal/ie_rodriguez_uniandes_edu_co/EQ-Q38cd-KdGjoj1Xg620PcBNZKJceGet2lQTZ7d5PP_XA?e=TMgx1l)
 
 ### Contexto
 
