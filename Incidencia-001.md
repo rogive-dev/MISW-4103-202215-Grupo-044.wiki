@@ -25,5 +25,5 @@ Cuando se trata de crear una etiqueta con un nombre cuya longitud es mayor a 191
 ### Contexto
 
 * **Versión de la ABP:** 3.41.1
-* **Sistema operativo:** Zorin OS 16.1 Sistema operativo: Windows 10 Pro
+* **Sistema operativo:** Windows 10 Pro
 * **Navegador:** Google Chrome (64-bit)
