@@ -2,7 +2,7 @@
 
 | Identificador                    | Descripción                                                                      |
 | -------------------------------- | -------------------------------------------------------------------------------- |
-| [IN001](Incidencia-001) | Error al acceder al recurso 'help' al visualizar el sitio desde el admin         |
+| [IN001](Incidencia-001) | Error al acceder al recurso 'help' de la barra de navegación del sitio desde el admin     |
 | [IN006](Incidencia-006) | Error en la creación de etiqueta con nombres de longitud mayor a 191 caracteres  |
 | [IN007](Incidencia-007) | Error al enviar correo en la recuperación de contraseña                          |
 | [IN008](Incidencia-008) | No hay límite de tamaño en la carga de imágenes para el perfil de usuario        |
